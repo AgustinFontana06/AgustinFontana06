@@ -77,7 +77,7 @@ I hold a B2 English certification (Cambridge First).
 
 
 <p align="center">
-  <a href="https://github.com/AgustinFontana06/Gestor-De-Expedientes-Backend">
+  <a href="https://github.com/AgustinFontana06/Gestor-de-expedientes-Backend">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=AgustinFontana06&repo=Gestor-De-Expedientes-Backend&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&bg_color=6B21A8" />
   </a>
 </p>
