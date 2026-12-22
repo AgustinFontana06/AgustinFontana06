@@ -73,6 +73,16 @@ I hold a B2 English certification (Cambridge First).
 </p>
 
 ## **Projects**
+
+
+
+<p align="center">
+  <a href="https://github.com/AgustinFontana06/Seminario_de_lenguaje_.NET">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AgustinFontana06&repo=Seminario_de_lenguaje_.NET&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&bg_color=6B21A8" />
+  </a>
+</p>
+
+
 <p align="center">
   <a href="https://github.com/AgustinFontana06/Gestor-de-expedientes">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=AgustinFontana06&repo=Gestor-De-Expedientes&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&bg_color=6B21A8" />
